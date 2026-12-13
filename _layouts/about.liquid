@@ -107,7 +107,11 @@ layout: default
         <h3 class="h6 font-weight-bold">Conference Reviewer</h3>
         <p>{{ site.data.academic_service.conference_reviewers | join: ', ' | escape }}</p>
         <h3 class="h6 font-weight-bold">Journal Reviewer</h3>
-        <p>{{ site.data.academic_service.journal_reviewers | join: ', ' | escape }}</p>
+        <ul>
+          {% for journal in site.data.academic_service.journal_reviewers %}
+            <li>{{ journal | escape }}</li>
+          {% endfor %}
+        </ul>
       </section>
     {% endif %}
 
