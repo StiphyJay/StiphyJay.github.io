@@ -92,6 +92,25 @@ layout: default
       {% include selected_papers.liquid %}
     {% endif %}
 
+    <!-- Academic service -->
+    {% if page.academic_service and site.data.academic_service %}
+      <section class="academic-service" aria-labelledby="academic-service-heading">
+        <h2 id="academic-service-heading">academic service</h2>
+        <h3 class="h6 font-weight-bold">Conference AC/PC</h3>
+        <ul class="mb-3">
+          {% for service in site.data.academic_service.conference_leadership %}
+            <li>
+              <strong>{{ service.role | escape }}:</strong> {{ service.venues | join: ', ' | escape }}
+            </li>
+          {% endfor %}
+        </ul>
+        <h3 class="h6 font-weight-bold">Conference Reviewer</h3>
+        <p>{{ site.data.academic_service.conference_reviewers | join: ', ' | escape }}</p>
+        <h3 class="h6 font-weight-bold">Journal Reviewer</h3>
+        <p>{{ site.data.academic_service.journal_reviewers | join: ', ' | escape }}</p>
+      </section>
+    {% endif %}
+
     {% if page.honors %}
       <br>
       <h2>honors and awards</h2>

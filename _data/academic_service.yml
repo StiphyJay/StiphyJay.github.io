@@ -1,0 +1,40 @@
+conference_leadership:
+  - role: Area Chair
+    venues:
+      - ICLR 2026
+      - NeurIPS 2026
+      - ICML 2027
+  - role: Program Chair
+    venues:
+      - IJCAI 2027
+  - role: Program Committee
+    venues:
+      - AAAI 2026
+      - AAAI 2027
+      - ECAI 2025
+
+conference_reviewers:
+  - ICCV
+  - CVPR
+  - NeurIPS
+  - ICLR
+  - ICML
+  - AAAI
+  - ACM MM
+  - CoRL
+  - IROS
+  - ICRA
+  - RSS
+
+journal_reviewers:
+  - TPAMI
+  - T-RO
+  - IJRR
+  - TIP
+  - IJCV
+  - TMM
+  - T-ITS
+  - TCSVT
+  - RA-L
+  - PR
+  - TVT
