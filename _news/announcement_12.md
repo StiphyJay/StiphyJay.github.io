@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Invited to serve as a **Program Committee (PC) member** for **[IJCAI 2027](https://2027.ijcai.org/)**. :sparkles: :smile:
+Invited to serve as a **Program Chair** for **[IJCAI 2027](https://2027.ijcai.org/)**. :sparkles: :smile:
