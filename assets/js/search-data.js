@@ -450,7 +450,7 @@ ninja.data = [{
           section: "News",},{id: "news-plumegs-has-been-accepted-to-aaai-2027-congratulations-ziyu-sparkles-smile",
           title: 'PlumeGS has been accepted to AAAI 2027. Congratulations, Ziyu! :sparkles: :smile:',
           description: "",
-          section: "News",},{id: "news-tftrack-has-been-accepted-to-ieee-robotics-and-automation-letters-ra-l-and-the-code-is-available-sparkles-smile",
+          section: "News",},{id: "news-tftrack-has-been-accepted-to-ieee-robotics-and-automation-letters-ra-l-and-the-code-is-available-congratulations-zhaofeng-sparkles-smile",
           title: 'TFTrack has been accepted to IEEE Robotics and Automation Letters (RA-L), and the...',
           description: "",
           section: "News",},{id: "projects-project-1",
