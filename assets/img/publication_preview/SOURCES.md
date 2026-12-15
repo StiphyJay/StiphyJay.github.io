@@ -269,3 +269,16 @@ Figure 2: execution-conditioned parameter generation framework.
 - GenVLA: November 29, 2026, the first arXiv submission date. [arXiv record](https://arxiv.org/abs/2611.39395)
 
 TrioCL's publisher-hosted figures require sign-in. Its publication entry uses the verified IEEE record and has no substitute or invented preview.
+
+## coordae-overview.png
+
+Figure 2: coordinate encoding, shared-grid readout, and image generation.
+
+- [Paper](https://arxiv.org/html/2612.10521v1)
+- [Original image](https://arxiv.org/html/2612.10521v1/overview.png)
+
+## Publication ordering
+
+The full list groups papers by publication year and orders the 2026 entries by their first public release (`release_date`). For arXiv papers, this is the original submission date; TrioCL has publisher-provided month precision (July 2026). These ordering dates are independent of the acceptance and IEEE indexing announcements in News.
+
+Science Robotics has `selected_priority=1` to keep it first in the homepage's Selected Publications, independently of the full list's date order.
