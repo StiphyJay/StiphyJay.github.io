@@ -6,6 +6,9 @@ description: "publications by categories in reversed chronological order. <stron
 nav: true
 nav: true
 nav_order: 2
+scholar:
+  sort_by: [year, release_date]
+  order: descending
 ---
 
 <!-- _pages/publications.md -->
@@ -16,6 +19,6 @@ nav_order: 2
 
 <div class="publications">
 
-{% bibliography --sort_by year,release_date --order descending %}
+{% bibliography %}
 
 </div>
