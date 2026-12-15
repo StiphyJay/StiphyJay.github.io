@@ -16,6 +16,6 @@ nav_order: 2
 
 <div class="publications">
 
-{% bibliography %}
+{% bibliography --sort_by year,release_date --order descending %}
 
 </div>
