@@ -8,14 +8,14 @@ The site generates responsive WebP variants from these assets.
 
 Figure 3: tracking paradigm comparison.
 
-- [Paper or official project](https://arxiv.org/html/2609.07738v1/)
+- [Paper or official project](https://arxiv.org/html/2609.07738v1)
 - [Original image](https://arxiv.org/html/2609.07738v1/compare.png)
 
 ## vae-lfa-teaser.png
 
 Figure 1: image editing teaser.
 
-- [Paper or official project](https://arxiv.org/html/2605.08250v1/)
+- [Paper or official project](https://arxiv.org/html/2605.08250v1)
 - [Original image](https://arxiv.org/html/2605.08250v1/figures/teaser.png)
 
 ## resilient-overview.jpg
@@ -133,3 +133,139 @@ PTT conference paper pipeline from the official README.
 
 - [Paper or official project](https://github.com/shanjiayao/PTT)
 - [Original image](https://raw.githubusercontent.com/shanjiayao/PTT/master/docs/pipeline.png)
+
+## visnec-overview.png
+
+Figure 2: visual necessity scoring and semantic-aware data selection.
+
+- [Paper or official project](https://arxiv.org/html/2603.01195v2)
+- [Original image](https://arxiv.org/html/2603.01195v2/pipeline.png)
+
+## ibla-overview.png
+
+Figure 1: vision-language alignment and visual-token framework.
+
+- [Paper or official project](https://arxiv.org/html/2607.08194v1)
+- [Original image](https://arxiv.org/html/2607.08194v1/framework_v2.png)
+
+## gsrender-overview.png
+
+Figure 2: GSRender overall framework.
+
+- [Paper or official project](https://arxiv.org/html/2412.14579v2)
+- [Original image](https://arxiv.org/html/2412.14579v2/Overall.png)
+
+## fqpetr-overview.png
+
+Figure 3: position-embedding architecture comparison.
+
+- [Paper or official project](https://arxiv.org/html/2502.15488v4)
+- [Original image](https://arxiv.org/html/2502.15488v4/pe_comparsion2.png)
+
+## focustrack-overview.png
+
+Figure 3: the focus-and-suppress tracking framework.
+
+- [Paper or official project](https://arxiv.org/html/2602.24133v2)
+- [Original image](https://arxiv.org/html/2602.24133v2/DiffTrack_pipeline_final.png)
+
+## p2p-overview.png
+
+Figure 4: part-to-part motion tracking framework.
+
+- [Paper or official project](https://arxiv.org/html/2407.05238v3)
+- [Original image](https://arxiv.org/html/2407.05238v3/Fig4.png)
+
+## ptq4ris-overview.png
+
+Figure 2: dual-region quantization.
+
+- [Paper or official project](https://arxiv.org/html/2409.17020v2)
+- [Original image](https://arxiv.org/html/2409.17020v2/picture/Visual-DRO.png)
+
+## rwkvquant-results.png
+
+Figure 1: accuracy versus model size.
+
+- [Paper or official project](https://arxiv.org/html/2505.03803v1)
+- [Original image](https://arxiv.org/html/2505.03803v1/imgs/quant_res_compare.png)
+
+## moequant-results.png
+
+Figure 1: quantization accuracy comparison.
+
+- [Paper or official project](https://arxiv.org/html/2505.03804v1)
+- [Original image](https://arxiv.org/html/2505.03804v1/imgs/performance.png)
+
+## mano-overview.png
+
+Figure 1: the Mano framework.
+
+- [Paper or official project](https://arxiv.org/html/2509.17336v3)
+- [Original image](https://arxiv.org/html/2509.17336v3/agent_overview.png)
+
+## illm-overview.png
+
+Figure 3: integer-only inference compared with conventional quantization.
+
+- [Paper or official project](https://arxiv.org/html/2405.17849v2)
+- [Original image](https://arxiv.org/html/2405.17849v2/figures/i-llm-Smooth_vs_I-LLM.png)
+
+## wkvquant-overview.png
+
+Figure 6: block-wise and cross-block reconstruction objectives.
+
+- [Paper or official project](https://arxiv.org/html/2402.12065v2)
+- [Original image](https://arxiv.org/html/2402.12065v2/CRR.png)
+
+## lttr-overview.png
+
+Figure 1: the LiDAR tracking transformer framework.
+
+- [Paper or official project](https://arxiv.org/html/2110.14921v1)
+- [Original image](https://arxiv.org/html/2110.14921v1/overallnetwork.png)
+
+## dmio-overview.png
+
+Figure 2: DMIO architecture from the corresponding original arXiv preprint.
+
+- [Paper or official project](https://arxiv.org/html/2404.09051v1)
+- [Original image](https://arxiv.org/html/2404.09051v1/figer2.jpg)
+
+## streaming4d-overview.png
+
+Figure 1: block-wise video generation and incremental reconstruction.
+
+- [Paper or official project](https://arxiv.org/html/2609.00610v2)
+- [Original image](https://arxiv.org/html/2609.00610v2/pipeline.png)
+
+## mkd2world-teaser.png
+
+Figure 1: GUI state representations and typed spatial Markdown.
+
+- [Paper or official project](https://arxiv.org/html/2611.06544v1)
+- [Original image](https://arxiv.org/html/2611.06544v1/teaser.png)
+
+## angularfm-teaser.png
+
+Figure 1: joint-circle representations and robot manipulation teaser.
+
+- [Paper or official project](https://arxiv.org/html/2611.35721v1)
+- [Original image](https://arxiv.org/html/2611.35721v1/omega_fm_teaser_v6.png)
+
+## genvla-overview.png
+
+Figure 2: execution-conditioned parameter generation framework.
+
+- [Paper or official project](https://arxiv.org/html/2611.39395v2)
+- [Original image](https://arxiv.org/html/2611.39395v2/genvla_framework.png)
+
+## News date sources (added December 2026)
+
+- Streaming4D: April 23, 2026 is the workshop's official acceptance-notification date. The workshop is non-archival, so no proceedings publication date exists. [Official workshop](https://4dvisionworkshop.github.io/)
+- TrioCL: December 1, 2026 is the article-specific "Date Added to IEEE Xplore", distinct from the July conference date. [IEEE record](https://ieeexplore.ieee.org/document/11791566)
+- MKD2World: November 4, 2026, the first arXiv submission date. [arXiv record](https://arxiv.org/abs/2611.06544)
+- AngularFM: November 26, 2026, the first arXiv submission date. [arXiv record](https://arxiv.org/abs/2611.35721)
+- GenVLA: November 29, 2026, the first arXiv submission date. [arXiv record](https://arxiv.org/abs/2611.39395)
+
+TrioCL's publisher-hosted figures require sign-in. Its publication entry uses the verified IEEE record and has no substitute or invented preview.
