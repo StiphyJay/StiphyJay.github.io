@@ -471,7 +471,7 @@ ninja.data = [{
           section: "News",},{id: "news-tftrack-has-been-accepted-to-ieee-robotics-and-automation-letters-ra-l-and-the-code-is-available-congratulations-zhaofeng-sparkles-smile",
           title: 'TFTrack has been accepted to IEEE Robotics and Automation Letters (RA-L), and the...',
           description: "",
-          section: "News",},{id: "news-our-preprint-uni-mapx-is-now-available-on-arxiv-uni-mapx-achieves-91-02-the-highest-score-in-our-comparison-with-the-robodojo-agent-leaderboard-trophy-sparkles-smile",
+          section: "News",},{id: "news-our-preprint-uni-mapx-is-now-available-on-arxiv-uni-mapx-achieves-91-02-the-highest-score-in-our-comparison-with-the-robodojo-agent-track-leaderboard-trophy-sparkles-smile",
           title: 'Our preprint Uni-MapX is now available on arXiv. Uni-MapX achieves 91.02, the highest...',
           description: "",
           section: "News",},{id: "projects-project-1",
