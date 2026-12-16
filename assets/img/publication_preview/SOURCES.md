@@ -282,3 +282,12 @@ Figure 2: coordinate encoding, shared-grid readout, and image generation.
 The full list groups papers by publication year and orders the 2026 entries by their first public release (`release_date`). For arXiv papers, this is the original submission date; TrioCL has publisher-provided month precision (July 2026). These ordering dates are independent of the acceptance and IEEE indexing announcements in News.
 
 Science Robotics has `selected_priority=1` to keep it first in the homepage's Selected Publications, independently of the full list's date order.
+
+## unimapx-teaser.png
+
+Figure 1: the shared metric map built from RGB wrist-camera motion, its recorded uncertainty, and the paper's benchmark comparison.
+
+- [Paper](https://arxiv.org/html/2612.22483v2)
+- [Original image](https://arxiv.org/html/2612.22483v2/fig_teaser.png)
+
+The publication ordering uses December 14, 2026, the first arXiv submission date.
