@@ -291,3 +291,13 @@ Figure 1: the shared metric map built from RGB wrist-camera motion, its recorded
 - [Original image](https://arxiv.org/html/2612.22483v2/fig_teaser.png)
 
 The publication ordering uses December 14, 2026, the first arXiv submission date.
+
+## egoomniworld-teaser.png
+
+Figure 1: the Ego-Action-World interaction loop and the Node, Edge, Chain, and Loop question structures.
+
+- [Paper](https://arxiv.org/html/2610.18499v1)
+- [Original image](https://arxiv.org/html/2610.18499v1/teaser.png)
+- [ICLR 2027 acceptance record](https://openreview.net/forum?id=6K2K5cAxlD)
+
+The News announcement uses December 17, 2026, the date of the official acceptance decision. The publication is listed under ICLR 2027 and retains October 13, 2026, the first arXiv submission date, as its release date.
