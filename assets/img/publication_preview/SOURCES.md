@@ -301,3 +301,14 @@ Figure 1: the Ego-Action-World interaction loop and the Node, Edge, Chain, and L
 - [ICLR 2027 acceptance record](https://openreview.net/forum?id=6K2K5cAxlD)
 
 The News announcement uses December 17, 2026, the date of the official acceptance decision. The publication is listed under ICLR 2027 and retains October 13, 2026, the first arXiv submission date, as its release date.
+
+## trackm3d-overview.png
+
+The framework diagram from the official TrackM3D repository, covering unified feature extraction, the target-dependent state space model, and motion prediction.
+
+- [Official code and figure](https://github.com/haooozi/TrackM3D)
+- [Original image](https://raw.githubusercontent.com/haooozi/TrackM3D/main/docs/trackm3d.png)
+- [IEEE publication](https://ieeexplore.ieee.org/document/11859892)
+- [PubMed record](https://pubmed.ncbi.nlm.nih.gov/43222516/)
+
+The News and publication release date use December 21, 2026, the electronic publication date recorded in PubMed. Crossref metadata confirms the title, seven-author order, journal, publication year, and DOI 10.1109/TIP.2026.3763991.
