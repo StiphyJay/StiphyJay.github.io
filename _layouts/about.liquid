@@ -104,6 +104,10 @@ layout: default
             </li>
           {% endfor %}
         </ul>
+        {% if site.data.academic_service.conference_shepherds %}
+          <h3 class="h6 font-weight-bold">Conference Shepherd</h3>
+          <p>{{ site.data.academic_service.conference_shepherds | join: ', ' | escape }}</p>
+        {% endif %}
         <h3 class="h6 font-weight-bold">Conference Reviewer</h3>
         <p>{{ site.data.academic_service.conference_reviewers | join: ', ' | escape }}</p>
         <h3 class="h6 font-weight-bold">Journal Reviewer</h3>

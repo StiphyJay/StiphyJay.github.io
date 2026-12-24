@@ -11,6 +11,9 @@ conference_leadership:
       - AAAI 2027
       - ECAI 2025
 
+conference_shepherds:
+  - RSS 2027
+
 conference_reviewers:
   - ICCV
   - CVPR
@@ -23,6 +26,7 @@ conference_reviewers:
   - IROS
   - ICRA
   - RSS
+  - CPAL 2027
 
 journal_reviewers:
   - IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
