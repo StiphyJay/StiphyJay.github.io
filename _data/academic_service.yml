@@ -4,11 +4,9 @@ conference_leadership:
       - ICLR 2026
       - NeurIPS 2026
       - ICML 2027
-  - role: Program Chair
+  - role: Program Committee (PC)
     venues:
       - IJCAI 2027
-  - role: Program Committee
-    venues:
       - AAAI 2026
       - AAAI 2027
       - ECAI 2025
