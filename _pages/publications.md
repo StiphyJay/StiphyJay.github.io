@@ -18,7 +18,13 @@ scholar:
 {% include bib_search.liquid %}
 
 <div class="publications">
+  <section id="preprints" aria-labelledby="preprints-heading">
+    <h2 id="preprints-heading">Preprints</h2>
+    {% bibliography --query @*[journal^=arXiv] %}
+  </section>
 
-{% bibliography %}
-
+  <section id="accepted-publications" aria-labelledby="accepted-publications-heading" class="mt-5">
+    <h2 id="accepted-publications-heading">Accepted / Published Papers</h2>
+    {% bibliography --query !@*[journal^=arXiv] %}
+  </section>
 </div>
