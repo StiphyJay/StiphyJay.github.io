@@ -486,7 +486,7 @@ ninja.data = [{
           section: "News",},{id: "news-trackm3d-has-been-accepted-to-ieee-transactions-on-image-processing-tip-and-the-code-is-available-congratulations-jiahao-sparkles-smile",
           title: 'TrackM3D has been accepted to IEEE Transactions on Image Processing (TIP), and the...',
           description: "",
-          section: "News",},{id: "news-our-preprint-uni-memrsi-is-now-available-on-arxiv-by-combining-recursive-self-improvement-rsi-with-reusable-skill-memory-uni-memrsi-substantially-reduces-redundant-planning-and-model-calls-while-improving-task-success-rates-and-execution-efficiency-robot-rocket-sparkles",
+          section: "News",},{id: "news-our-preprint-uni-memrsi-is-now-available-on-arxiv-by-combining-recursive-self-improvement-rsi-with-reusable-skill-memory-uni-memrsi-substantially-reduces-redundant-planning-and-model-calls-while-improving-task-success-rates-and-execution-efficiency-the-project-page-is-also-available-robot-rocket-sparkles",
           title: 'Our preprint Uni-MemRSI is now available on arXiv. By combining recursive self-improvement (RSI)...',
           description: "",
           section: "News",},{id: "projects-project-1",
